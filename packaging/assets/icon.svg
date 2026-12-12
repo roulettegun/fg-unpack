@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
-  <rect x="64" y="64" width="896" height="896" rx="208" fill="#111318" stroke="#2B303B" stroke-width="14"/>
-  <path d="M512 248L744 382V642L512 776L280 642V382L512 248Z" stroke="#E6EBF2" stroke-width="34" stroke-linejoin="round"/>
-  <path d="M280 382L512 516L744 382" stroke="#8C95A4" stroke-width="26" stroke-linejoin="round"/>
-  <path d="M512 516V776" stroke="#8C95A4" stroke-width="26" stroke-linecap="round"/>
-  <path d="M512 316V432M452 380L512 440L572 380" stroke="#2F81F7" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="64" y="64" width="896" height="896" rx="208" fill="#111318" stroke="#2F3644" stroke-width="16"/>
+  <rect x="82" y="82" width="860" height="860" rx="192" stroke="#1E232E" stroke-width="6"/>
+  <path d="M512 236L752 374V650L512 788L272 650V374L512 236Z" fill="#181C24" stroke="#F0F4FA" stroke-width="34" stroke-linejoin="round"/>
+  <path d="M272 374L512 512L752 374" stroke="#94A0B4" stroke-width="26" stroke-linejoin="round"/>
+  <path d="M512 512V788" stroke="#94A0B4" stroke-width="26" stroke-linecap="round"/>
+  <path d="M512 304V430M448 374L512 438L576 374" stroke="#2F81F7" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -66,9 +66,7 @@ pub(crate) fn perf_core_count() -> usize {
         .and_then(|v| usize::try_from(v).ok())
         .filter(|&n| n > 0)
         .unwrap_or_else(|| {
-            std::thread::available_parallelism()
-                .map(std::num::NonZeroUsize::get)
-                .unwrap_or(4)
+            std::thread::available_parallelism().map_or(4, std::num::NonZeroUsize::get)
         })
 }
 

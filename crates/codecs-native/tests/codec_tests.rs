@@ -240,7 +240,7 @@ fn bcj_x86_and_4x4_chunk_framing_roundtrip() {
     // 1. x86 BCJ (`exe`) round-trip with E8/E9 instructions
     let mut code = vec![0x90u8; 4096];
     for pos in (16..4000).step_by(37) {
-        code[pos] = if pos % 2 == 0 { 0xE8 } else { 0xE9 };
+        code[pos] = if (pos & 1) == 0 { 0xE8 } else { 0xE9 };
         let disp: i32 = -120;
         code[pos + 1..pos + 5].copy_from_slice(&disp.to_le_bytes());
     }

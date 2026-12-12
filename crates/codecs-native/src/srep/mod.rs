@@ -184,6 +184,7 @@ impl DecoderStage for SrepDecoder {
                 });
             }
 
+            #[allow(unknown_lints, clippy::manual_is_multiple_of)]
             if stat_size % 12 != 0 {
                 return Err(StageError::CorruptStream {
                     codec: "srep".to_owned(),
@@ -236,7 +237,10 @@ fn decode_srep_block(
 ) -> Result<(), StageError> {
     let mut lit_pos = 0usize;
 
-    for rec in stat_buf.chunks_exact(12) {
+    let mut rec_off = 0usize;
+    while rec_off + 12 <= stat_buf.len() {
+        let rec = &stat_buf[rec_off..rec_off + 12];
+        rec_off += 12;
         let lit_len = u32::from_le_bytes([rec[0], rec[1], rec[2], rec[3]]) as usize;
         let offset = u32::from_le_bytes([rec[4], rec[5], rec[6], rec[7]]) as u64;
         let match_len = u32::from_le_bytes([rec[8], rec[9], rec[10], rec[11]]) as usize;
@@ -420,7 +424,7 @@ pub fn encode_srep3(data: &[u8], base_len: usize, chunk_size: usize) -> Vec<u8> 
                     continue;
                 }
             }
-            if pos % 16 == 0 {
+            if pos.trailing_zeros() >= 4 {
                 index.insert(fp, pos);
             }
             pos += 1;

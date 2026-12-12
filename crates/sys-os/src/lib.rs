@@ -185,9 +185,7 @@ pub fn perf_core_count() -> usize {
     }
     #[cfg(not(target_os = "macos"))]
     {
-        std::thread::available_parallelism()
-            .map(std::num::NonZeroUsize::get)
-            .unwrap_or(4)
+        std::thread::available_parallelism().map_or(4, std::num::NonZeroUsize::get)
     }
 }
 
@@ -541,10 +539,12 @@ pub fn install_interrupt_signal_hook() {
     #[cfg(unix)]
     {
         SIGNAL_HOOK_INSTALLED.get_or_init(|| {
+            let fn_ptr: extern "C" fn(libc::c_int) = handle_sig;
+            let handler = fn_ptr as *const () as libc::sighandler_t;
             // SAFETY: `handle_sig` only performs an async-signal-safe atomic store (`AtomicBool::store`).
             unsafe {
-                libc::signal(libc::SIGINT, handle_sig as usize);
-                libc::signal(libc::SIGTERM, handle_sig as usize);
+                libc::signal(libc::SIGINT, handler);
+                libc::signal(libc::SIGTERM, handler);
             }
         });
     }
