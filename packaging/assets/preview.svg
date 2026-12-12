@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" fill="none">
+  <rect width="760" height="470" rx="14" fill="#0B0C0E" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  <!-- Titlebar -->
+  <rect x="0.5" y="0.5" width="759" height="44" rx="14" fill="#101216"/>
+  <rect x="0.5" y="30" width="759" height="14.5" fill="#101216"/>
+  <line x1="0" y1="45" x2="760" y2="45" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <!-- macOS traffic lights -->
+  <circle cx="22" cy="22.5" r="5.5" fill="#FF5F56"/>
+  <circle cx="40" cy="22.5" r="5.5" fill="#FFBD2E"/>
+  <circle cx="58" cy="22.5" r="5.5" fill="#27C93F"/>
+  <!-- Brand -->
+  <path d="M84 15.8L89.2 18.8V25.2L84 28.2L78.8 25.2V18.8L84 15.8Z" stroke="#F5F7FA" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M78.8 18.8L84 21.8L89.2 18.8M84 21.8V28.2" stroke="#F5F7FA" stroke-width="1.35" stroke-linejoin="round"/>
+  <text x="98" y="26.5" fill="#F5F7FA" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="13" font-weight="600">FG Unpack</text>
+  <!-- Gear icon -->
+  <circle cx="732" cy="22.5" r="2.2" stroke="#9AA0A8" stroke-width="1.3"/>
+  <path d="M732 16.5V17.8M732 27.2V28.5M727.8 18.3L728.7 19.2M735.3 25.8L736.2 26.7M726 22.5H727.3M736.7 22.5H738M727.8 26.7L728.7 25.8M735.3 19.2L736.2 18.3" stroke="#9AA0A8" stroke-width="1.3" stroke-linecap="round"/>
+
+  <!-- Hero Extraction Card -->
+  <rect x="60" y="76" width="640" height="332" rx="12" fill="#14161A" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="82" y="122" fill="#F5F7FA" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="34" font-weight="600">68.4%</text>
+  <text x="82" y="142" fill="#9AA0A8" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="12">142 / 208 files</text>
+  <!-- Cancel button -->
+  <rect x="608" y="96" width="70" height="30" rx="8" fill="rgba(248,81,73,0.14)" stroke="rgba(248,81,73,0.42)" stroke-width="1"/>
+  <text x="643" y="115" text-anchor="middle" fill="#FF7B72" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="12" font-weight="500">Cancel</text>
+
+  <!-- Progress bar -->
+  <rect x="82" y="158" width="596" height="8" rx="4" fill="#0B0C0E" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="82" y="158" width="408" height="8" rx="4" fill="#2F81F7"/>
+
+  <!-- 3 Stat Pills -->
+  <rect x="82" y="180" width="192" height="52" rx="8" fill="#0B0C0E" stroke="rgba(255,255,255,0.08)"/>
+  <text x="94" y="198" fill="#9AA0A8" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="10" font-weight="600">SPEED</text>
+  <text x="94" y="218" fill="#F5F7FA" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="14" font-weight="600">1,636.8 MB/s</text>
+
+  <rect x="284" y="180" width="192" height="52" rx="8" fill="#0B0C0E" stroke="rgba(255,255,255,0.08)"/>
+  <text x="296" y="198" fill="#9AA0A8" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="10" font-weight="600">ETA</text>
+  <text x="296" y="218" fill="#F5F7FA" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="14" font-weight="600">42s</text>
+
+  <rect x="486" y="180" width="192" height="52" rx="8" fill="#0B0C0E" stroke="rgba(255,255,255,0.08)"/>
+  <text x="498" y="198" fill="#9AA0A8" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="10" font-weight="600">RAM</text>
+  <text x="498" y="218" fill="#F5F7FA" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="14" font-weight="600">163 MiB / 3.60 GiB</text>
+
+  <!-- Sparkline -->
+  <rect x="82" y="246" width="596" height="80" rx="8" fill="#0B0C0E" stroke="rgba(255,255,255,0.08)"/>
+  <line x1="90" y1="260" x2="670" y2="260" stroke="rgba(210,153,34,0.25)" stroke-dasharray="3 4"/>
+  <line x1="90" y1="286" x2="670" y2="286" stroke="rgba(255,255,255,0.05)"/>
+  <path d="M90 310 L148 302 L206 286 L264 278 L322 271 L380 274 L438 265 L496 268 L554 263 L612 266 L670 262" stroke="#2F81F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 318 L148 316 L206 312 L264 313 L322 310 L380 311 L438 308 L496 309 L554 308 L612 307 L670 308" stroke="rgba(210,153,34,0.65)" stroke-width="1.3"/>
+
+  <!-- Stage indicator -->
+  <text x="82" y="352" fill="#9AA0A8" font-family="ui-monospace, SF Mono, Menlo, monospace" font-size="12">fg-01.bin · srep:m3yf+xt3azp</text>
+  <rect x="618" y="339" width="60" height="19" rx="9.5" fill="rgba(63,185,80,0.12)" stroke="rgba(63,185,80,0.28)"/>
+  <text x="648" y="352" text-anchor="middle" fill="#3FB950" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="10" font-weight="600">NATIVE</text>
+
+  <line x1="82" y1="368" x2="678" y2="368" stroke="rgba(255,255,255,0.08)"/>
+  <text x="82" y="390" fill="#9AA0A8" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="12" font-weight="500">&gt; Details &amp; Logs (14)</text>
+
+  <!-- Status Strip -->
+  <rect x="0.5" y="438" width="759" height="31.5" rx="14" fill="#14161A"/>
+  <rect x="0.5" y="438" width="759" height="14" fill="#14161A"/>
+  <line x1="0" y1="438" x2="760" y2="438" stroke="rgba(255,255,255,0.08)"/>
+  <text x="18" y="458" fill="#9AA0A8" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11">Extracting 68.4% · 1,636.8 MB/s</text>
+  <rect x="200" y="446" width="110" height="17" rx="8.5" fill="rgba(63,185,80,0.12)" stroke="rgba(63,185,80,0.3)"/>
+  <text x="255" y="458" text-anchor="middle" fill="#3FB950" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="9.5" font-weight="600">SLEEP PREVENTED</text>
+  <text x="742" y="458" text-anchor="end" fill="#9AA0A8" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11">v0.1.0</text>
+</svg>
