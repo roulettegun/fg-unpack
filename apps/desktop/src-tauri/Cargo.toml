@@ -1,0 +1,28 @@
+[package]
+name = "fg-unpack-desktop"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Minimalist native desktop interface for fg-unpack"
+
+[[bin]]
+name = "fg-unpack-gui"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+arc-parser = { path = "../../../crates/arc-parser" }
+codecs-shim = { path = "../../../crates/codecs-shim" }
+pipeline = { path = "../../../crates/pipeline" }
+sys-os = { path = "../../../crates/sys-os" }
+serde.workspace = true
+serde_json.workspace = true
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+
+[lints]
+workspace = true

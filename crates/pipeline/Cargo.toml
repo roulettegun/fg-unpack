@@ -1,0 +1,30 @@
+[package]
+name = "pipeline"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+autobenches = false
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "pipeline-bench"
+path = "benches/pipeline_bench.rs"
+
+[dependencies]
+arc-parser = { path = "../arc-parser" }
+codecs-native = { path = "../codecs-native" }
+codecs-shim = { path = "../codecs-shim" }
+sys-os = { path = "../sys-os" }
+thiserror.workspace = true
+serde.workspace = true
+sha2.workspace = true
+crossbeam-channel.workspace = true
+bytes.workspace = true
+crc32fast.workspace = true
+md-5.workspace = true
+tempfile.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true

@@ -1,0 +1,27 @@
+[package]
+name = "cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "fg-unpack"
+path = "src/main.rs"
+
+[dependencies]
+arc-parser = { path = "../arc-parser" }
+codecs-native = { path = "../codecs-native" }
+codecs-shim = { path = "../codecs-shim" }
+pipeline = { path = "../pipeline" }
+sys-os = { path = "../sys-os" }
+thiserror.workspace = true
+clap.workspace = true
+crc32fast.workspace = true
+md-5.workspace = true
+tempfile.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

@@ -1,0 +1,20 @@
+[package]
+name = "codecs-shim"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "mock-shim"
+path = "src/bin/mock_shim.rs"
+
+[dependencies]
+arc-parser = { path = "../arc-parser" }
+codecs-native = { path = "../codecs-native" }
+sys-os = { path = "../sys-os" }
+thiserror.workspace = true
+tempfile.workspace = true
+bytes.workspace = true

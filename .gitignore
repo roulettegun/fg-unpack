@@ -1,0 +1,9 @@
+/target/
+/dist/
+apps/desktop/node_modules/
+apps/desktop/dist/
+*.dmg
+*.AppImage
+*.deb
+*.tar.gz
+.DS_Store

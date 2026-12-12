@@ -1,0 +1,21 @@
+{
+  "name": "fg-unpack-desktop",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "~2.11.0",
+    "@tauri-apps/plugin-dialog": "~2.7.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "~2.11.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.11"
+  }
+}
